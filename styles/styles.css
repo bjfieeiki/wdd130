@@ -12,7 +12,6 @@ a {
     color: #00f;
 }
 
-
 nav {
     background-color: #3b3e91;
     padding: 1rem;
@@ -28,7 +27,7 @@ nav a {
     text-decoration: none;
     font-size: 1.2rem;
     font-weight: 700;
-    color:#fff;
+    color: #fff;
 }
 
 h1 {
@@ -38,13 +37,20 @@ h1 {
     margin-bottom: 9px;
 }
 
-header, footer {
+header,
+.grid,
+footer {
     max-width: 840px;
     margin: 0 auto;
 }
 
+.grid {
+    display: grid;
+    align-items: center;
+
+}
+
 main {
-    padding: 0rem;
     grid-column: 2/3;
     margin: 1rem;
 }
@@ -61,7 +67,7 @@ main img {
     padding: 2px;
     box-shadow: 0 0 30px gray;
     float: right;
-    margin:1rem 0 1rem 1rem;
+    margin: 1rem 0 1rem 1rem;
 }
 
 aside p {
@@ -80,7 +86,7 @@ aside {
 }
 
 aside img {
-    width:100%;
+    width: 100%;
     height: auto;
     display: block;
 }
@@ -88,7 +94,7 @@ aside img {
 aside h2 {
     position: absolute;
     left: 50%;
-    transform: translateX(-50%); 
+    transform: translateX(-50%);
     top: 3rem;
     color: #3B3E91;
 }
@@ -115,15 +121,9 @@ ul {
     background-color: rgb(234, 212, 255);
 }
 
-header, .grid, footer {
-    max-width: 1200px;
-    margin:auto;
-}
-
-.grid {
-    display: grid;
-    align-items: center;
-    margin-top: 1rem;
+/*  
+from .grid?    
+margin-top: 1rem;
     margin-bottom: 1rem;
     gap: 2rem;
-}
+*/
