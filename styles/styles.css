@@ -51,7 +51,7 @@ footer {
 }
 
 main {
-    grid-column: 2/3;
+    grid-column: 2;
     margin: 1rem;
 }
 
@@ -77,12 +77,9 @@ aside p {
 }
 
 aside {
-    width: 30rem;
-    margin: 10px 0;
+    width: 20rem;
     position: relative;
-    grid-column: 1/2;
-    grid-row: 1/2;
-    background-color: #EAD4FF;
+    grid-row: 1;
 }
 
 aside img {
@@ -93,10 +90,8 @@ aside img {
 
 aside h2 {
     position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    top: 3rem;
-    color: #3B3E91;
+    top: 35px;
+    left: 125px;
 }
 
 footer {
@@ -116,14 +111,22 @@ ul {
 
 /* Class Selectors */
 .box {
-    border: 2px solid rgb(0 0 0 / .2);
-    padding: 1em;
-    background-color: rgb(234, 212, 255);
+    margin: 1rem;
+    border: 1px solid rgb(0 0 0 / .2);
+    padding: 1rem;
+    background-color: rgb(256, 155, 116);
+    color: black;
 }
 
-/*  
-from .grid?    
-margin-top: 1rem;
-    margin-bottom: 1rem;
-    gap: 2rem;
+/*
+h2 {
+    display: block;
+    font-size: 1.5em;
+    margin-block-start: .83em;
+    margin-block-end: .83em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
 */
