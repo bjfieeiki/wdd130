@@ -1,7 +1,7 @@
 :root {
     --primary-color: #ffffff;
     --secondary-color: #78cdd0;
-    --accent1-color: #0e04a8;
+    --accent1-color: navy;
     --accent2-color: hsl(193, 62%, 83%);
     --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
@@ -125,4 +125,91 @@ article {
     padding: 2px;
     margin: .8rem;
     box-shadow: 0 0 20px #333;
+}
+
+/* Contact Page */
+.info h1 {
+    text-align: center;
+    margin: 1rem 0 0.5rem;
+    background: none;
+    color: var(--accent1-color);
+    opacity: 1;
+    position: static;
+}
+
+.info p {
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.map-info-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 1rem 0;
+}
+
+iframe {
+    width: 100%;
+    height: 300px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+button {
+    justify-self: center;
+    background-color: navy;
+    color: #ffffff;
+    border: none;
+    border-radius: .5rem;
+    padding: .5rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.team {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.profiles figure {
+    margin: 0;
+}
+
+.profiles img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    background: #eee;
+}
+
+.profiles figcaption {
+    margin-top: 0.4rem;
+    font-size: 0.9rem;
+}
+
+footer {
+    background-color: var(--accent2-color);
+    padding: 1rem;
 }
